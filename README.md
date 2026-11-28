@@ -60,6 +60,6 @@
 
 ## 📫 联系
 
-- 🌐 网站：<https://lyrnox.com>
+- 🌐 网站：lyrnox@lyrnox.com
 
 <div align="center"><sub>Make it run on the edge. Keep it private.</sub></div>
