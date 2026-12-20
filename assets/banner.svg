@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Lyrnox">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <g opacity="0.07" stroke="#E2E8F0" stroke-width="1">
+    <path d="M0 80H1200M0 160H1200M0 240H1200"/>
+    <path d="M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
+  </g>
+  <circle cx="1060" cy="70" r="180" fill="#38BDF8" opacity="0.08"/>
+  <circle cx="1120" cy="260" r="120" fill="#818CF8" opacity="0.08"/>
+  <rect x="64" y="74" width="56" height="6" rx="3" fill="url(#accent)"/>
+  <text x="64" y="158" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#F8FAFC">Lyrnox</text>
+  <text x="66" y="208" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#94A3B8">Android apps · Self-hosted tools</text>
+  <text x="66" y="252" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#64748B">github.com/lyrnoxfan</text>
+</svg>

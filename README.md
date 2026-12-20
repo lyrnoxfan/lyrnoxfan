@@ -1,27 +1,41 @@
-![Lyrnox 的开发手记：Android、边缘应用和自托管工具](https://raw.githubusercontent.com/lyrnoxfan/lyrnoxfan/main/assets/field-notes.svg)
+<div align="center">
 
-**我是 Lyrnox。** 下面这几件作品里，最安静的是随笺，连联网权限都没有；最闲不住的是桌宠，你看别的 App 时它还在屏幕上散步。
+<img src="https://raw.githubusercontent.com/lyrnoxfan/lyrnoxfan/main/assets/banner.svg" alt="Lyrnox" width="100%" />
 
-[个人网站](https://lyrnox.com)　·　[邮件联系](mailto:lyrnox@lyrnox.com)　·　[全部仓库](https://github.com/lyrnoxfan?tab=repositories)
+[个人网站](https://lyrnox.com) · [邮箱](mailto:lyrnox@lyrnox.com) · [全部仓库](https://github.com/lyrnoxfan?tab=repositories)
 
-### 在手机上
+</div>
 
-[**花信 · 少女巡游**](https://github.com/lyrnoxfan/Hanashin-Journey) — 一册可以装进支付宝的角色图鉴。六位少女、六个站点，从首页插画到付款卡头都可以换。[下载 APK →](https://github.com/lyrnoxfan/Hanashin-Journey/releases/latest)
+这里是我维护的一些应用和工具。
 
-[**随笺**](https://github.com/lyrnoxfan/suijian) — 用 Kotlin、Compose 和 Room 写的离线笔记。不申请联网权限，文字就留在手机里。
+## 精选项目
 
-[**奶油桌宠**](https://github.com/lyrnoxfan/cream-deskpet) — 一个会在屏幕上散步的小家伙。走路循环用纯 Java 的程序化骨架实现，不靠逐帧贴图播放。
+### 花信 · 少女巡游
 
-### 在云端
+[![花信主题预览](https://raw.githubusercontent.com/lyrnoxfan/Hanashin-Journey/main/docs/previews/journey-4.png)](https://github.com/lyrnoxfan/Hanashin-Journey)
 
-[**PolyDrive**](https://github.com/lyrnoxfan/polydrive) — 用 Workers 搭个人网盘，把文件备份到 Telegram 或 WebDAV；也有[原生 Android 客户端](https://github.com/lyrnoxfan/Polydrive-Android)。
+支付宝主题管理器：六套二次元主题、角色图鉴界面、首页插画和付款码皮肤。
 
-[**Cloudflare Anon Chat**](https://github.com/lyrnoxfan/cloudflare-anon-chat) — 一个跑在边缘的匿名聊天室：从一条文字消息，到语音和视频通话。
+[源码](https://github.com/lyrnoxfan/Hanashin-Journey) · [下载 APK](https://github.com/lyrnoxfan/Hanashin-Journey/releases/latest)
 
-### 自托管工具箱
+## Android 应用
 
-[博客](https://github.com/lyrnoxfan/open-blog) · [网盘](https://github.com/lyrnoxfan/open-drive) · [邮箱](https://github.com/lyrnoxfan/open-mail) · [备份](https://github.com/lyrnoxfan/open-backup) · [笔记](https://github.com/lyrnoxfan/open-notes)
+- [随笺](https://github.com/lyrnoxfan/suijian)：离线笔记，Kotlin + Compose + Room，不申请联网权限。
+- [奶油桌宠](https://github.com/lyrnoxfan/cream-deskpet)：悬浮桌宠，纯 Java 程序化骨架动画。
+- [EdgeSSH Android](https://github.com/lyrnoxfan/EdgeSSH-Android)：SSH 终端、SFTP、主机管理。
+- [Polydrive Android](https://github.com/lyrnoxfan/Polydrive-Android)：个人网盘原生客户端。
+- [LX 视频](https://github.com/lyrnoxfan/lx-video)：独立短视频 App。
+- [时光预算](https://github.com/lyrnoxfan/time-budget)：使用时长管理，含 Web 控制台和 Worker 后端。
 
----
+## Cloudflare / 自托管
 
-<sub>能本地就不上传，能跑在边缘就不养服务器。</sub>
+- [PolyDrive](https://github.com/lyrnoxfan/polydrive)：Workers 个人网盘，支持 Telegram / WebDAV 多副本备份。
+- [Cloudflare Anon Chat](https://github.com/lyrnoxfan/cloudflare-anon-chat)：匿名实时聊天室，支持文字、图片、语音、文件和音视频通话。
+- [auto-backup-worker](https://github.com/lyrnoxfan/auto-backup-worker)：定时备份仓库快照到 WebDAV。
+- Open 系列：[博客](https://github.com/lyrnoxfan/open-blog) / [网盘](https://github.com/lyrnoxfan/open-drive) / [邮箱](https://github.com/lyrnoxfan/open-mail) / [备份](https://github.com/lyrnoxfan/open-backup) / [笔记](https://github.com/lyrnoxfan/open-notes) / [视频](https://github.com/lyrnoxfan/open-video) / [Flappy](https://github.com/lyrnoxfan/open-flappy)
+
+## 模块与工具
+
+- [InstallerX](https://github.com/lyrnoxfan/InstallerX)：ColorOS / Realme 安装器扩展。
+- [recent-stack](https://github.com/lyrnoxfan/recent-stack)：第三方桌面下强制最近任务堆叠。
+- [HeatUp](https://github.com/lyrnoxfan/HeatUp)：Android 原生负载 / 压力测试工具。
