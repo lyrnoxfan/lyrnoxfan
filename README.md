@@ -1,6 +1,6 @@
 ![Lyrnox 的开发手记：Android、边缘应用和自托管工具](https://raw.githubusercontent.com/lyrnoxfan/lyrnoxfan/main/assets/field-notes.svg)
 
-你好，我是 **Lyrnox**。我写 Android 应用，也把个人服务部署在 Cloudflare Workers 上。做笔记时，我希望手机断网也能写；做网盘时，我希望文件不只存一份。
+**我是 Lyrnox。** 下面这几件作品里，最安静的是随笺，连联网权限都没有；最闲不住的是桌宠，你看别的 App 时它还在屏幕上散步。
 
 [个人网站](https://lyrnox.com)　·　[邮件联系](mailto:lyrnox@lyrnox.com)　·　[全部仓库](https://github.com/lyrnoxfan?tab=repositories)
 
