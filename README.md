@@ -10,7 +10,7 @@
 
 **[私密笔记](https://github.com/lyrnoxfan/open-notes)**　笔记加密保存在手机上。我把阅读和编辑的字号分开了，读长文时可以把字放大，切回编辑器又能多看几行。
 
-**[EdgeSSH](https://github.com/lyrnoxfan/EdgeSSH)**　在手机和浏览器里管理服务器。手机可以直连，浏览器走自己部署的 Worker，两端的 SSH 凭据各自保管。
+**[一曲 · YIQU](https://github.com/lyrnoxfan/music)**　选个心情和节奏，浏览器就能生成一首曲子。想自己写旋律，也可以给每件乐器画一条音高曲线。
 
 ---
 
